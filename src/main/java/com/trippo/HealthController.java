@@ -22,7 +22,7 @@ import java.util.Map;
 // @Restcontroller와 관련된 Annotation을 사용하려면 꼭 Spring-Boot-Starter-Web Dependency를 추가해줘야 한다.
 @RestController
 public class HealthController {
-    @GetMapping
+    @GetMapping("/health")
     public Map<String,String> health(){
         return Map.of("status","UP");
     }
